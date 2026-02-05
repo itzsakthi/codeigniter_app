@@ -1,0 +1,170 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    color: #111827;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #111827;
+}
+
+table {
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+table th {
+    background: #f3f4f6;
+    color: #111827;
+    font-weight: 600;
+}
+
+table tr:hover {
+    background: #f9fafb;
+}
+
+
+button {
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+    opacity: 0.9;
+}
+
+button.deleteBtn {
+    background: #dc2626;
+}
+
+button.deleteBtn:hover {
+    background: #b91c1c;
+}
+
+.modal {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.2);
+}
+
+.card {
+    background: #fff;
+    border-radius: 6px;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.1);
+}
+
+.card h3 {
+    color: #374151;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+
+.form-control {
+    padding: 6px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.modal input[type="text"],
+.modal select {
+    width: 100%;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 6px;
+}
+
+
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+}
+
+
+/* Register page style */
+
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f4f6f9;
+    /* padding: 20px; */
+}
+
+.auth-box {
+    max-width: 360px;
+    width: 100%;
+    background: #fff;
+    padding: 25px;
+    border-radius: 6px;
+    box-shadow: 1px 4px 10px rgba(29, 168, 223, 0.3);
+}
+
+.auth-box h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #111827;
+}
+
+.auth-box input[type="text"],
+.auth-box input[type="password"] {
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+}
+
+.auth-box button {
+    width: 100%;
+    padding: 10px;
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+}
+
+.auth-box button:hover {
+    background: #1d4ed8;
+}
+
+.auth-box .error {
+    color: #dc2626;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.auth-box a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #2563eb;
+    text-decoration: none;
+}
